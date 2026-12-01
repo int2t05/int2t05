@@ -29,11 +29,11 @@
 ### 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [科技与科研周报：Agent 技能标准化与 AI 数学证明的验证缺口](https://blog.int2t.com/2026/11/30/2026-11-30-weekly-digest/) · 2026-11-30
 - [小样本手写勾叉检测调优复盘：离线增强踩坑与推理闭环](https://blog.int2t.com/2026/11/28/2026-11-29-yolo-small-object-tuning-review/) · 2026-11-28
 - [2026 年 11 月月报：先立判断与基线，再让 AI 和实验加速](https://blog.int2t.com/2026/11/27/2026-11-28-monthly-review/) · 2026-11-27
-- [AI 周报：万亿参数开源模型、五个高危漏洞和收紧的芯片管制](https://blog.int2t.com/2026/11/21/2026-11-22-weekly-ai-news/) · 2026-11-21
-- [GitHub 趋势周报：Agent 技能包成了新的 npm，接口和护栏一起补齐](https://blog.int2t.com/2026/11/21/2026-11-22-weekly-github-trending/) · 2026-11-21
-- [把知识库当产品做：科研工作站重构与多模型分工](https://blog.int2t.com/2026/11/21/2026-11-22-research-workstation-refactor/) · 2026-11-21<!-- BLOG-POST-LIST:END -->
+- [把知识库当产品做：科研工作站重构与多模型分工](https://blog.int2t.com/2026/11/21/2026-11-22-research-workstation-refactor/) · 2026-11-21
+- [AI 周报：万亿参数开源模型、五个高危漏洞和收紧的芯片管制](https://blog.int2t.com/2026/11/21/2026-11-22-weekly-ai-news/) · 2026-11-21<!-- BLOG-POST-LIST:END -->
 
 ---
 

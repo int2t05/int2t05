@@ -26,29 +26,6 @@
 
 ---
 
-### Featured Projects
-
-| Category | Project | Description |
-| --- | --- | --- |
-| **AI Agents & Knowledge** | [Cognik](https://github.com/int2t05/Cognik) | Self-hosted AI knowledge base with a self-iterating agent |
-| | [obsidian-knomate](https://github.com/int2t05/obsidian-knomate) | Local-first Obsidian knowledge base Agent with dual-index retrieval |
-| | [StarDissect](https://github.com/int2t05/StarDissect) | Self-hosted GitHub Star deep-analysis workbench with source-anchored evidence |
-| | [Tripwise](https://github.com/int2t05/Tripwise) | Visible, iterative desktop travel planning agent |
-| **Research & Daily Digests** | [auto-trend](https://github.com/int2t05/auto-trend) | Daily GitHub Trending scraper with LLM analysis on GitHub Pages |
-| | [zotero-arxiv-daily](https://github.com/int2t05/zotero-arxiv-daily) | Daily arXiv recommendations & LLM summaries tailored to Zotero |
-| | [rss-reader](https://github.com/int2t05/rss-reader) | Personal RSS aggregator & two-stage LLM briefing pipeline |
-| | [feedmerge](https://github.com/int2t05/feedmerge) | Zero-framework daily digest generator from public feeds |
-| | [rss-feed](https://github.com/int2t05/rss-feed) | Zero-server RSS subscription dashboard on GitHub Pages |
-| **Developer & Reading Tools** | [MarkSail](https://github.com/int2t05/MarkSail) | Cross-platform Tauri 2 WebView browser & Markdown reader |
-| | [FileSage](https://github.com/int2t05/FileSage) | Self-hosted Linux file manager with resumable uploads & AI ops |
-| | [AutoSync](https://github.com/int2t05/AutoSync) | Cross-platform bidirectional Git folder sync binary |
-| | [read4all](https://github.com/int2t05/read4all) | Multi-format attachment extraction MCP server (PyPI) |
-| | [mdsite](https://github.com/int2t05/mdsite) | Turn any Markdown folder into a browsable static website (`uvx mdsite`) |
-| **Agent Skills & Systems** | [science-skills](https://github.com/int2t05/science-skills) / [engineering-skills](https://github.com/int2t05/engineering-skills) | Portable task-focused skills for Claude Code, Codex & Antigravity |
-| | [OSLab-TraceBench](https://github.com/int2t05/OSLab-TraceBench) | C/Linux OS mechanism models, `/proc` kernel module & TraceBench |
-
----
-
 ### Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->

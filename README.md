@@ -29,8 +29,8 @@
 ### Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [科技与科研周报：智能体从对话走向可验证的工程与科研](https://blog.int2t.com/2026/12/13/2026-12-13-weekly-digest/) · 2026-12-13
 - [模糊逻辑为什么不是「不精确」：连续隶属度建模与平滑控制](https://blog.int2t.com/2026/12/12/2026-12-13-fuzzy-logic-and-evolutionary-algorithms/) · 2026-12-12
-- [科技与科研周报：LLM 驱动的算法进化与后量子密码迁移](https://blog.int2t.com/2026/12/07/2026-12-07-weekly-digest/) · 2026-12-07
+- [科技与科研周报：LLM 驱动的算法进化与后量子密码迁移](https://blog.int2t.com/2026/12/06/2026-12-06-weekly-digest/) · 2026-12-06
 - [双模型协作与四层解耦：把 AI 跨端联调拉回可控闭环](https://blog.int2t.com/2026/12/05/2026-12-06-multi-model-dev-loop-and-layering/) · 2026-12-05
-- [科技与科研周报：Agent 技能标准化与 AI 数学证明的验证缺口](https://blog.int2t.com/2026/11/30/2026-11-30-weekly-digest/) · 2026-11-30
-- [小样本手写勾叉检测调优复盘：离线增强踩坑与推理闭环](https://blog.int2t.com/2026/11/28/2026-11-29-yolo-small-object-tuning-review/) · 2026-11-28<!-- BLOG-POST-LIST:END -->
+- [科技与科研周报：Agent 技能标准化与 AI 数学证明的验证缺口](https://blog.int2t.com/2026/11/29/2026-11-29-weekly-digest/) · 2026-11-29<!-- BLOG-POST-LIST:END -->

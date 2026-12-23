@@ -57,5 +57,4 @@ CS Undergrad & Incoming PhD in AI @ <a href="https://www.scut.edu.cn/en/">SCUT</
 - [台式机升级的净支出核算：用实时比价决定换不换主板](https://blog.int2t.com/2026/12/19/2026-12-20-desktop-upgrade-net-cost-accounting/) · 2026-12-19
 - [科技与科研周报：智能体从对话走向可验证的工程与科研](https://blog.int2t.com/2026/12/13/2026-12-13-weekly-digest/) · 2026-12-13
 - [模糊逻辑为什么不是「不精确」：连续隶属度建模与平滑控制](https://blog.int2t.com/2026/12/12/2026-12-13-fuzzy-logic-and-evolutionary-algorithms/) · 2026-12-12
-- [科技与科研周报：LLM 驱动的算法进化与后量子密码迁移](https://blog.int2t.com/2026/12/06/2026-12-06-weekly-digest/) · 2026-12-06
-<!-- BLOG-POST-LIST:END -->
+- [科技与科研周报：LLM 驱动的算法进化与后量子密码迁移](https://blog.int2t.com/2026/12/06/2026-12-06-weekly-digest/) · 2026-12-06<!-- BLOG-POST-LIST:END -->

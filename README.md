@@ -1,5 +1,11 @@
 <div align="center">
 
+<p>
+  <a href="https://www.scut.edu.cn/en/">
+    <img src="https://upload.wikimedia.org/wikipedia/en/2/26/South_China_University_of_Technology_logo.png" width="80" alt="South China University of Technology" />
+  </a>
+</p>
+
 # int2t05
 
 CS Undergrad & Incoming PhD in AI @ <a href="https://www.scut.edu.cn/en/">SCUT</a> · Evolutionary Computation × LLM · Verifiable Agents
@@ -17,11 +23,7 @@ CS Undergrad & Incoming PhD in AI @ <a href="https://www.scut.edu.cn/en/">SCUT</
   <img src="https://komarev.com/ghpvc/?username=int2t05&style=flat-square&color=1F3A5F&label=Visitors" alt="Visitors" />
 </p>
 
-<p>
-  <a href="https://www.scut.edu.cn/en/">
-    <img src="https://upload.wikimedia.org/wikipedia/en/2/26/South_China_University_of_Technology_logo.png" width="80" alt="South China University of Technology" />
-  </a>
-</p>
+
 
 </div>
 

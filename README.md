@@ -19,7 +19,7 @@ CS Undergrad & Incoming PhD in AI @ <a href="https://www.scut.edu.cn/en/">SCUT</
 
 <p>
   <a href="https://www.scut.edu.cn/en/">
-    <img src="./assets/scut-logo-light-blue.png" width="260" alt="South China University of Technology" />
+    <img src="https://upload.wikimedia.org/wikipedia/en/2/26/South_China_University_of_Technology_logo.png" width="80" alt="South China University of Technology" />
   </a>
 </p>
 

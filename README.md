@@ -1,10 +1,8 @@
 <div align="center">
-  
-<img src="https://avatars.githubusercontent.com/u/162337178?v=4" width="140" alt="avatar" />
-  
+
 # int2t05
 
-CS Undergrad & Incoming PhD in AI @ SCUT · Evolutionary Computation × LLM · Verifiable Agents
+CS Undergrad & Incoming PhD in AI @ <a href="https://www.scut.edu.cn/en/">SCUT</a> · Evolutionary Computation × LLM · Verifiable Agents
 
 <p>
   <a href="https://blog.int2t.com">
@@ -17,6 +15,12 @@ CS Undergrad & Incoming PhD in AI @ SCUT · Evolutionary Computation × LLM · V
     <img src="https://img.shields.io/badge/GitHub-int2t05-1F3A5F?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=int2t05&style=flat-square&color=1F3A5F&label=Visitors" alt="Visitors" />
+</p>
+
+<p>
+  <a href="https://www.scut.edu.cn/en/">
+    <img src="./assets/scut-logo-light-blue.png" width="260" alt="South China University of Technology" />
+  </a>
 </p>
 
 </div>
@@ -53,6 +57,3 @@ CS Undergrad & Incoming PhD in AI @ SCUT · Evolutionary Computation × LLM · V
 - [模糊逻辑为什么不是「不精确」：连续隶属度建模与平滑控制](https://blog.int2t.com/2026/12/12/2026-12-13-fuzzy-logic-and-evolutionary-algorithms/) · 2026-12-12
 - [科技与科研周报：LLM 驱动的算法进化与后量子密码迁移](https://blog.int2t.com/2026/12/06/2026-12-06-weekly-digest/) · 2026-12-06
 <!-- BLOG-POST-LIST:END -->
-
-<br />
-

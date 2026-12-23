@@ -1,5 +1,7 @@
 <div align="center">
-
+  
+<img src="https://avatars.githubusercontent.com/u/162337178?v=4" width="140" alt="avatar" />
+  
 # int2t05
 
 CS Undergrad & Incoming PhD in AI @ SCUT · Evolutionary Computation × LLM · Verifiable Agents
